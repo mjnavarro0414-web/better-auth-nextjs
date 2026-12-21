@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. The auth UI only uses these names (text-ink, bg-surface,
+ * border-line, bg-accent, text-danger, ...), so restyling the whole app is a
+ * matter of changing the values below.
+ */
+:root {
+  --c-paper: #f6f7f9;
+  --c-surface: #ffffff;
+  --c-ink: #14202b;
+  --c-ink-muted: #4a5866;
+  --c-ink-subtle: #6b7785;
+  --c-line: #dde2e7;
+  --c-accent: #0b5d52;
+  --c-accent-hover: #094d44;
+  --c-accent-soft: #e2f1ee;
+  --c-btn-ink: #ffffff;
+  --c-danger: #b42318;
+  --c-danger-soft: #fdeceb;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-paper: #0f1418;
+    --c-surface: #161d22;
+    --c-ink: #e7ecef;
+    --c-ink-muted: #a9b4bd;
+    --c-ink-subtle: #87939d;
+    --c-line: #2a343c;
+    --c-accent: #4fbfab;
+    --c-accent-hover: #6fd0be;
+    --c-accent-soft: #15302b;
+    --c-btn-ink: #0b1512;
+    --c-danger: #f97066;
+    --c-danger-soft: #3a1714;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--c-paper);
+  --color-surface: var(--c-surface);
+  --color-ink: var(--c-ink);
+  --color-ink-muted: var(--c-ink-muted);
+  --color-ink-subtle: var(--c-ink-subtle);
+  --color-line: var(--c-line);
+  --color-accent: var(--c-accent);
+  --color-accent-hover: var(--c-accent-hover);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-btn-ink: var(--c-btn-ink);
+  --color-danger: var(--c-danger);
+  --color-danger-soft: var(--c-danger-soft);
+}
+
+body {
+  background: var(--c-paper);
+  color: var(--c-ink);
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
