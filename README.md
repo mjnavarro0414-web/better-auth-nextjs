@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Better Auth boilerplate
 
 Next.js 16 (App Router) + Better Auth + Drizzle (Postgres/Neon) + Tailwind v4.
